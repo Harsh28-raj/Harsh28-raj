@@ -42,7 +42,7 @@ I build AI systems end-to-end, from architecture to deployment: autonomous multi
 - 🔧 Taking **AgentOS** from a working multi-agent backend to a production-grade v2
 - 🌍 Contributing to open-source RAG / agent infrastructure (**RAGFlow**), working toward bug fixes and tests
 - 💼 Building AI-powered hiring features and backend services as an AI Agentic Engineering Intern
-- 🧮 Daily DSA practice: 450+ problems solved, LeetCode contest rating 1575
+
 
 ---
 
