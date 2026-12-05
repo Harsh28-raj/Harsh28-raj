@@ -168,6 +168,8 @@ Design choices worth noting: Postgres (not Redis) for checkpointing so long-pend
 
 ## 🌍 Open Source
 
+[![Rust Anything: Contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/Harsh28-raj/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=Harsh28-raj)
+
 | Project | Contribution | Status |
 |---|---|---|
 | [RAGFlow](https://github.com/infiniflow/ragflow) | [#20548](https://github.com/infiniflow/ragflow/pull/20548): docs update adding a provider to the tested OpenAI-API-compatible model list | ✅ Merged |
